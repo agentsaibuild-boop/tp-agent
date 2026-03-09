@@ -1,0 +1,13 @@
+# Normalize line endings to LF on commit (works correctly on Linux/Mac/Windows)
+* text=auto eol=lf
+
+# Shell scripts must always be LF
+*.sh text eol=lf
+
+# Explicitly binary files
+*.png binary
+*.jpg binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.jar binary
